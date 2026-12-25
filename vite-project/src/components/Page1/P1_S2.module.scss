@@ -1,0 +1,133 @@
+$width:945px;
+$height:515px;
+$background-repeat: no-repeat;
+$background-size: cover;
+@mixin KANT1{
+    width: $width;
+    height: $height;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    background-image: url(../../assets/girl.png);
+    background-size: $background-size;
+    background-repeat: $background-repeat;
+}
+.abzac{
+    width: 270px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    color: white;
+    h1{
+        font-size: 34px;
+    }
+    p{
+        font-size: 16px;
+    }
+}
+.kartinka2{
+    width: $width;
+    height: $height;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    background-image: url(../../assets/irina.png);
+    background-size: $background-size;
+    background-repeat: $background-repeat;
+}
+.sect2{
+    width: 100vw;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .centrov{
+        width: 100vw;
+        height: 515px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .kartochka1{
+            @include KANT1;
+            .text{
+                @extend .abzac;
+            }
+            .knopki{
+                width: 250px;
+                height: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                color: white;
+            }
+        }
+        .kartochka2{
+            @extend .kartinka2;
+            .text{
+                @extend .abzac;
+            }
+            .knopki{
+                width: 250px;
+                height: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                color: white;
+            }
+        }
+    }
+}
+@media (max-width: 1600px){
+    .sect2{
+        width: 100%;
+        height: auto;
+        .centrov{
+            width: 100%;
+            height: auto;
+            .kartochka1, .kartochka2{
+                width: 50%;
+                height: 450px;
+                background-position: center;
+            }
+        }
+    }
+}
+@media (max-width: 900px){
+    .sect2{
+        height: auto;
+        .centrov{
+            flex-direction: column;
+            gap: 20px;
+            .kartochka1, .kartochka2{
+                width: 100%;
+                height: 400px;
+            }
+        }
+    }
+}
+@media (max-width: 500px){
+    .sect2{
+        .centrov{
+            gap: 15px;
+            .kartochka1, .kartochka2{
+                height: 320px;
+                .text{
+                    width: 90%;
+                    margin-bottom: 20px;
+                    h1{
+                        font-size: 26px;
+                    }
+                    p{
+                        font-size: 14px;
+                    }
+                    .knopki{
+                        width: 200px;
+                    }
+                }
+            }
+        }
+    }
+}

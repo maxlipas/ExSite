@@ -1,0 +1,110 @@
+$size: cover;
+$repeat: no-repeat;
+@mixin Kont{
+    width: 750px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-align: center;
+    h1{
+        font-size: 38px;
+    }
+}
+.sect4{
+    width: 100vw;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    .centrov{
+        width: 100vw;
+        height: 770px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image: url(../../assets/BABENKA.png);
+        background-size: $size;
+        background-repeat: $repeat;
+        .blok{
+            @include Kont;
+            .ryad{
+                width: 450px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                .knopki{
+                    width: 215px;
+                    height: 40px;
+                    background-color: transparent;
+                    border: 0.3px solid white;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 1600px){
+    .sect4{
+        width: 100%;
+        height: 650px;
+        .centrov{
+            width: 100%;
+            height: 100%;
+            background-position: center;
+            .blok{
+                width: 90%;
+                max-width: 700px;
+            }
+        }
+    }
+}
+@media (max-width: 900px){
+    .sect4{
+        height: auto;
+        min-height: 500px;
+        .centrov{
+            height: auto;
+            min-height: 500px;
+            padding: 60px 20px;
+            .blok{
+                width: 100%;
+                height: auto;
+                gap: 30px;
+                h1{
+                    font-size: 30px;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 500px){
+    .sect4{
+        min-height: 450px;
+        .centrov{
+            padding: 50px 15px;
+            .blok{
+                gap: 24px;
+                h1{
+                    font-size: 24px;
+                }
+                .ryad{
+                    width: 100%;
+                    height: auto;
+                    flex-direction: column;
+                    gap: 12px;
+                    .knopki{
+                        width: 100%;
+                        max-width: 250px;
+                        height: 40px;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,93 @@
+$size: cover;
+$repeat: no-repeat;
+@mixin KONTUS{
+    width: 420px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    h1{
+        font-size: 35px;
+        color: black;
+    }
+    p{
+        font-size: 16px;
+        color: #666666;
+    }
+    p1{
+        font-size: 14px;
+        color: black;
+    }
+}
+.sect5{
+    width: 100vw;
+    height: 530px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../../assets/splat.png);
+    background-size: $size;
+    background-repeat: $repeat;
+    .centrov{
+        width: 1200px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        .blok{
+            @include KONTUS;
+        }
+    }
+}
+@media (max-width: 1600px){
+    .sect5{
+        width: 100%;
+        height: 480px;
+        .centrov{
+            width: 90%;
+            height: auto;
+        }
+    }
+}
+@media (max-width: 900px){
+    .sect5{
+        height: auto;
+        min-height: 420px;
+        padding: 50px 20px;
+        background-position: center;
+        .centrov{
+            width: 100%;
+            justify-content: center;
+            .blok{
+                width: 100%;
+                max-width: 450px;
+                gap: 15px;
+                text-align: center;
+                h1{
+                    font-size: 30px;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 500px){
+    .sect5{
+        min-height: 380px;
+        padding: 40px 15px;
+        .centrov{
+            .blok{
+                height: auto;
+                gap: 12px;
+                h1{
+                    font-size: 24px;
+                }
+                p{
+                    font-size: 14px;
+                }
+                p1{
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+}
